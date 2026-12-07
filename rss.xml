@@ -5,7 +5,7 @@
     <link>https://jichangshequ.com/</link>
     <description>机场社区致力于构建公开、透明的网络节点稳定性众测与跨平台使用经验交流平台。聚焦突发阻断预警、晚高峰丢包众包反馈、工单响应 SLA 审计与避坑防跑路指南。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 26 Nov 2026 09:20:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:22:45 GMT</lastBuildDate>
     <atom:link href="https://jichangshequ.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>2026机场推荐与梯子推荐指南：家庭软路由网关、电视盒子与多终端统一分流实战</title>
@@ -20,6 +20,27 @@
       <guid isPermaLink="true">https://jichangshequ.com/articles/2026-airport-recommendation.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
       <description><![CDATA[机场社区2026年度实测长文：深度测评推荐前六名物理专线机场，附7折优惠码HQ66、dly88、yjx888、ll88、sx0077及sds88全套餐折后价格换算明细与智能路由测试。]]></description>
+    </item>
+    <item>
+      <title>2026 稳定高速节点推荐与使用指南：机场节点裸连与中转差异、晚高峰防卡顿实操</title>
+      <link>https://jichangshequ.com/articles/2026-jichang-jiedian-luolian-gaosu-wending-zhinan.html</link>
+      <guid isPermaLink="true">https://jichangshequ.com/articles/2026-jichang-jiedian-luolian-gaosu-wending-zhinan.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:37:00 GMT</pubDate>
+      <description><![CDATA[围绕“稳定节点”“稳定节点推荐”“机场节点推荐”“稳定高速节点”“机场节点裸连”以及“2026 机场推荐”“稳定机场推荐”“靠谱机场推荐”展开，解析裸连与中转线路差异、晚高峰丢包排查与防跑路自检清单。]]></description>
+    </item>
+    <item>
+      <title>2026 稳定节点推荐与主力机场评测指南：如何挑选长期靠谱的机场独立节点</title>
+      <link>https://jichangshequ.com/articles/2026-wending-jiedian-zhuli-jichang-zhinan.html</link>
+      <guid isPermaLink="true">https://jichangshequ.com/articles/2026-wending-jiedian-zhuli-jichang-zhinan.html</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[围绕“稳定节点”“稳定节点推荐”“机场节点推荐”“机场独立节点”“2026 机场推荐”“稳定机场推荐”“老牌机场推荐”“靠谱机场推荐”展开，解析晚高峰稳连标准、节点筛选方法与防跑路自检清单。]]></description>
+    </item>
+    <item>
+      <title>2027 线路架构技术解析：稳定节点、纯净节点判定与机场节点裸连排障指南</title>
+      <link>https://jichangshequ.com/articles/2027-stable-pure-node-bare-connect-architecture-guide.html</link>
+      <guid isPermaLink="true">https://jichangshequ.com/articles/2027-stable-pure-node-bare-connect-architecture-guide.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:17:00 GMT</pubDate>
+      <description><![CDATA[面向 2027 线路架构的纯技术科普与工程排障长文，系统解析稳定节点与纯净节点判定标准、机场节点裸连与 IPLC/IEPL 专线/中转/BGP 线路差异、晚高峰低延迟评估体系，以及 ChatGPT、TikTok、Netflix/Disney+ 的底层路由与流媒体解锁选型逻辑。]]></description>
     </item>
     <item>
       <title>2026机场推荐与梯子推荐：晚高峰专线实测、套餐选型避坑与防跑路深度解析</title>
@@ -47,7 +68,7 @@
       <link>https://jichangshequ.com/articles/art-01-jichang-tuijian.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-01-jichang-tuijian.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[2026年最新机场推荐与机场推荐 2026全景指南，深度评测物理IEPL/IPLC专线与公网中转线路差异，盘点晚高峰稳定、好用机场推荐与科学上网机场推荐实测表现及优惠选购建议。]]></description>
+      <description><![CDATA[2026年最新2026 机场推荐与稳定机场推荐全景指南，深度评测物理IEPL/IPLC专线与公网中转在稳定节点、稳定节点推荐、机场节点推荐及机场独立节点上的实测表现，附主力机场推荐、靠谱机场推荐对比与选购避坑建议。]]></description>
     </item>
     <item>
       <title>靠谱机场推荐与避坑指南：老牌机场怎么选才能防跑路？</title>
@@ -82,7 +103,7 @@
       <link>https://jichangshequ.com/articles/art-06-wending-jichang.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-06-wending-jichang.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[聚焦每日晚高峰二十点至二十三点骨干网拥堵难题，实测筛选2026稳定机场推荐与晚高峰稳定机场榜单，提供零丢包IEPL专线与稳定梯子推荐实测数据，满足高清观影与办公。]]></description>
+      <description><![CDATA[聚焦每日晚高峰（20:00—23:00）骨干网拥堵难题，围绕2026 机场推荐与稳定机场推荐实测标准，深入解析稳定节点、稳定节点推荐、机场节点推荐与机场独立节点筛选方法，提供靠谱机场推荐与主力机场推荐避坑参考。]]></description>
     </item>
     <item>
       <title>大流量机场套餐对比：满足大文件传输与高频观影需求</title>
@@ -103,7 +124,7 @@
       <link>https://jichangshequ.com/articles/art-09-zhuanxian-jiedian.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-09-zhuanxian-jiedian.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[面向高稳定办公与开发者需求，深入评测2026顶级专线机场推荐架构，全面解析广深IEPL与沪日IPLC专线传输优势，附晚高峰极低延迟与零丢包实测对比数据，杜绝伪专线。]]></description>
+      <description><![CDATA[面向高稳定办公与开发者需求，深入评测2026 机场推荐与稳定机场推荐中的物理专线架构，全面解析广深IEPL与沪日IPLC专线在稳定节点、稳定节点推荐、机场节点推荐及机场独立节点中的晚高峰低丢包优势，提供主力机场推荐与靠谱机场推荐筛选参考。]]></description>
     </item>
     <item>
       <title>新手机场挑选指南：从零开始搭建流畅的跨境网络</title>
@@ -208,7 +229,7 @@
       <link>https://jichangshequ.com/articles/art-24-shadowrocket.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-24-shadowrocket.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[专为iPhone与iPad苹果用户打造的Shadowrocket 机场推荐指南，汇总优质Shadowrocket 节点推荐与小火箭机场推荐标准，手把手演示小火箭订阅推荐扫码导入及省电防漏分流配置。]]></description>
+      <description><![CDATA[专为iPhone与iPad苹果用户打造的Shadowrocket小火箭机场推荐与配置指南，汇总优质Shadowrocket节点推荐、小火箭订阅筛选标准与晚高峰稳定线路评测。手把手演示扫码导入订阅、规则分流、国内直连及省电防漏优化技巧，帮助iOS用户在2026年快速获得低延迟、高稳定的移动跨境加速体验。]]></description>
     </item>
     <item>
       <title>v2rayN 机场推荐：Windows 电脑端适合用哪些机场服务？</title>
@@ -327,14 +348,14 @@
       <link>https://jichangshequ.com/articles/art-41-wending-jichang-xuanze-zhinan.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-41-wending-jichang-xuanze-zhinan.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[面向长期稳健办公与娱乐用户，梳理2026稳定机场推荐与稳定梯子推荐核心筛选逻辑，围绕物理专线质量、节点晚高峰实测下限、靠谱机场推荐评判标准及月付防踩雷策略全面解析。]]></description>
+      <description><![CDATA[面向长期稳健办公与娱乐用户，梳理2026 机场推荐、稳定机场推荐与主力机场推荐筛选逻辑，覆盖稳定节点、稳定节点推荐、机场节点推荐及机场独立节点评估标准，重点解析晚高峰低丢包、直连分流与靠谱机场推荐月付防跑路策略。]]></description>
     </item>
     <item>
       <title>2026 稳定机场推荐：高速节点、套餐对比与新手机场选购指南</title>
       <link>https://jichangshequ.com/articles/art-42-2026-wending-jichang-tuijian.html</link>
       <guid isPermaLink="true">https://jichangshequ.com/articles/art-42-2026-wending-jichang-tuijian.html</guid>
       <pubDate>Sat, 10 Oct 2026 04:00:00 GMT</pubDate>
-      <description><![CDATA[深入解析2026稳定机场推荐与老牌机场推荐技术架构，重点对比物理IEPL/IPLC专线与BGP中转机场推荐差异，横向盘点高速机场推荐套餐性价比及全平台客户端入门避坑建议。]]></description>
+      <description><![CDATA[深入解析2026 机场推荐、稳定机场推荐与主力机场推荐技术架构，重点对比物理IEPL/IPLC专线与BGP中转在稳定节点、稳定节点推荐、机场节点推荐及机场独立节点上的晚高峰实测差异，附靠谱机场推荐分流与月付防跑路建议。]]></description>
     </item>
     <item>
       <title>2026 专线节点选购与防坑全指南：从 IPLC/IEPL 原理剖析到机场跑路风险量化排查</title>
